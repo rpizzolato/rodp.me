@@ -21,7 +21,7 @@ On-site and remote support across multi-client MSP environments (offices, wareho
 
 - **Networking:** Cisco switches, UniFi wireless, VLANs; SonicWall and Meraki firewalls with site-to-site and remote access VPNs for businesses across LA, NY, and Miami
 - **Cloud:** AWS administration (EC2, S3, VPC, IAM, backup and security configuration); Microsoft 365 and Entra ID, including user provisioning and MFA rollout
-- **Projects:** email migrations from on-premises Exchange to Microsoft 365, Intune and Apple MDM deployments, ERP modernization
+- **Projects:** email migrations from other cloud providers to Microsoft 365, Intune and Apple MDM deployments, ERP modernization
 - **Security:** endpoint protection and EDR with ESET PROTECT and SentinelOne — threat detection, incident response, and policy enforcement
 - **Servers and virtualization:** Windows Server 2016–2022 (Active Directory, DNS, DHCP, GPO), Hyper-V hosts, Synology NAS backup and disaster recovery routines
 - **Automation:** PowerShell scripting and RMM platforms (NinjaOne, Tactical RMM) for patch management and proactive monitoring

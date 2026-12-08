@@ -21,7 +21,7 @@ Suporte presencial e remoto em ambientes MSP multi-cliente (escritórios, armaz�
 
 - **Redes:** switches Cisco, wireless UniFi, VLANs; firewalls SonicWall e Meraki com VPNs site-to-site e de acesso remoto para empresas entre LA, NY e Miami
 - **Cloud:** administração de AWS (EC2, S3, VPC, IAM, backup e configuração de segurança); Microsoft 365 e Entra ID, incluindo provisionamento de usuários e implantação de MFA
-- **Projetos:** migrações de e-mail do Exchange on-premises para o Microsoft 365, implantações de Intune e Apple MDM, modernização de ERP
+- **Projetos:** migrações de e-mail de outros provedores de nuvem para o Microsoft 365, implantações de Intune e Apple MDM, modernização de ERP
 - **Segurança:** proteção de endpoints e EDR com ESET PROTECT e SentinelOne — detecção de ameaças, resposta a incidentes e aplicação de políticas
 - **Servidores e virtualização:** Windows Server 2016–2022 (Active Directory, DNS, DHCP, GPO), hosts Hyper-V, backup e disaster recovery com Synology NAS
 - **Automação:** scripts PowerShell e plataformas RMM (NinjaOne, Tactical RMM) para gerenciamento de patches e monitoramento proativo
